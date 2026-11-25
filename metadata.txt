@@ -1,0 +1,26 @@
+[general]
+name=NL_NSPD_Layers
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Layers of the Russian NSPD/EGRN portal in QGIS: a local WMS bridge bypasses the WAF User-Agent restriction, adds thematic layers, base maps and Ministry of Digital Development certificates.
+version=1.0.0
+author=Architect Danil Marzaev
+email=newlayer@ro.ru
+
+about=NL_NSPD_Layers adds NSPD (nspd.gov.ru) WMS layers to QGIS through a local bridge that substitutes the User-Agent and Referer required by the portal. The catalog includes EGRN parcels, capital construction objects, administrative boundaries, protected zones, territorial zoning, natural areas, heat maps and base maps. The plugin can also install the bundled Russian Ministry of Digital Development root and intermediate certificates into the current user's certificate store. / Плагин добавляет слои НСПД (nspd.gov.ru) в QGIS через локальный WMS-мост, подменяющий User-Agent и Referer. В каталоге — участки ЕГРН, объекты капитального строительства, границы, ЗОУИТ, зонирование, природные территории, тепловые карты и карты-основы. Плагин также устанавливает сертификаты Минцифры из комплекта в хранилище текущего пользователя.
+
+homepage=https://github.com/DanilNewLayer/NL_NSPD_Layers#readme
+repository=https://github.com/DanilNewLayer/NL_NSPD_Layers
+tracker=https://github.com/DanilNewLayer/NL_NSPD_Layers/issues
+license=GPL-2.0
+
+hasProcessingProvider=no
+
+tags=nspd,wms,egrn,rosreestr,certificates,newlayer
+category=Web
+icon=icon.png
+experimental=False
+deprecated=False
+server=False
+
+changelog=1.0.0 — первый выпуск NL_NSPD_Layers: фирменное окно, меню «Модули newlayer.ru», каталог слоёв НСПД, локальный WMS-мост и установка сертификатов Минцифры.
