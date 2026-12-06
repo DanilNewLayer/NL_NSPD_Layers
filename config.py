@@ -4,7 +4,7 @@
 from __future__ import annotations
 
 PLUGIN_NAME = "NL_NSPD_Layers"
-PLUGIN_VERSION = "1.0.0"
+PLUGIN_VERSION = "1.0.1"
 PLUGIN_TITLE = "Слои НСПД"
 
 MENU_NAME = "&Модули newlayer.ru"

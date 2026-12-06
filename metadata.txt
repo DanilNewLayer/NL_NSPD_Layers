@@ -3,7 +3,7 @@ name=NL_NSPD_Layers
 qgisMinimumVersion=3.22
 qgisMaximumVersion=3.99
 description=Layers of the Russian NSPD/EGRN portal in QGIS: a local WMS bridge bypasses the WAF User-Agent restriction, adds thematic layers, base maps and Ministry of Digital Development certificates.
-version=1.0.0
+version=1.0.1
 author=Architect Danil Marzaev
 email=newlayer@ro.ru
 
@@ -23,4 +23,4 @@ experimental=False
 deprecated=False
 server=False
 
-changelog=1.0.0 — первый выпуск NL_NSPD_Layers: фирменное окно, меню «Модули newlayer.ru», каталог слоёв НСПД, локальный WMS-мост и установка сертификатов Минцифры.
+changelog=1.0.1 — исправления для публикации: проверка WMS идёт через opener локального моста вместо urllib.request.urlopen, для фиксированного вызова PowerShell добавлено обоснованное подавление B603. 1.0.0 — первый выпуск NL_NSPD_Layers: фирменное окно, меню «Модули newlayer.ru», каталог слоёв НСПД, локальный WMS-мост и установка сертификатов Минцифры.

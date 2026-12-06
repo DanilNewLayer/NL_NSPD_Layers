@@ -71,7 +71,9 @@ def install_certificates(files: list[str]) -> list[str]:
 
     script = _PS.format(list=list_file.replace("'", "''"),
                         result=result_file.replace("'", "''"))
-    completed = subprocess.run(
+    # argv фиксирован, shell=False, скрипт передаётся одним аргументом,
+    # а пути в нём экранированы — пользовательский ввод не исполняется.
+    completed = subprocess.run(  # nosec B603
         [_powershell(), "-NoProfile", "-NonInteractive", "-Command", script],
         capture_output=True, text=True, timeout=120,
         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),

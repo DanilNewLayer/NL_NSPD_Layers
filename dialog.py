@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import os
 import urllib.error
-import urllib.request
 
 from qgis.core import QgsProject, QgsRasterLayer, QgsSettings
 from qgis.PyQt.QtCore import QSize, Qt, QUrl
@@ -363,7 +362,7 @@ class NspdLayersDialog(QDialog):
             "/api/aeggis/v4/36048/wms?SERVICE=WMS&REQUEST=GetCapabilities"
         )
         try:
-            with urllib.request.urlopen(url, timeout=25) as response:
+            with self.bridge.opener.open(url, timeout=25) as response:
                 body = response.read(160).decode("utf-8", "replace")
                 status = response.status
         except (OSError, urllib.error.URLError) as exc:
