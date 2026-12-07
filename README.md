@@ -39,10 +39,15 @@ Digital Development certificates.
 Требуется QGIS 3.22+. Установка сертификатов Минцифры реализована для
 Windows; сами WMS-слои работают в QGIS на любой ОС.
 
+### Из официального репозитория QGIS
+
+Плагин опубликован в [официальном репозитории QGIS](https://plugins.qgis.org/plugins/NL_NSPD_Layers/).
+В QGIS откройте **Модули → Управление модулями…**, найдите
+`NL_NSPD_Layers` и нажмите **Установить**.
+
 ### Из GitHub Releases
 
-1. Скачайте `NL_NSPD_Layers.zip` из
-   [Releases](https://github.com/DanilNewLayer/NL_NSPD_Layers/releases).
+1. Скачайте `NL_NSPD_Layers.zip` из [последнего релиза](https://github.com/DanilNewLayer/NL_NSPD_Layers/releases/latest).
 2. QGIS → **Модули → Управление модулями… → Установить из ZIP**.
 3. Включите **NL_NSPD_Layers**.
 
